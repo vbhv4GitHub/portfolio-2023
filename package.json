@@ -35,7 +35,7 @@
   "devDependencies": {
     "@fullhuman/postcss-purgecss": "^9.1.0",
     "@tailwindcss/typography": "^0.5.20",
-    "@types/lodash": "^4.17.27",
+    "@types/lodash": "^4.17.28",
     "@types/node": "26.6.6",
     "@types/react": "19.3.0",
     "autoprefixer": "^10.7.0",
